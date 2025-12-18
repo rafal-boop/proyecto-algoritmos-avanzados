@@ -1,0 +1,13 @@
+﻿  bucket_sssp.cpp
+C:\codigos\algoritmos avanzados\algoritmos avanzados\bucket_sssp.cpp(38,20): error C2429: función de idioma 'Enlaces estructurados' requiere la marca de compilador '/std:c++17'
+  dijkstra.cpp
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(24,15): error C2429: función de idioma 'Enlaces estructurados' requiere la marca de compilador '/std:c++17'
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(29,26): error C2059: error de sintaxis: ':'
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(29,36): error C2143: error de sintaxis: falta ';' delante de '{'
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(30,22): error C2065: 'v': identificador no declarado
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(30,37): error C2065: 'w': identificador no declarado
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(31,22): error C2065: 'v': identificador no declarado
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(31,37): error C2065: 'w': identificador no declarado
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(32,32): error C2065: 'v': identificador no declarado
+C:\codigos\algoritmos avanzados\algoritmos avanzados\dijkstra.cpp(32,36): error C2065: 'v': identificador no declarado
+  Generando código...
